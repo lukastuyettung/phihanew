@@ -131,7 +131,7 @@ dialog{border:0;border-radius:1.4rem;background:var(--paper);color:var(--ink);pa
 .loa button{font-size:1.5rem}
 .slots b,.tiles button,.words b{font-size:calc(2.3rem*var(--fz,1))}
 .man button{font-size:3.6rem}.man button.k{font-size:3.4rem}
-.the button{font-size:3.6rem}.the span{font-size:2.75rem;line-height:1.02;padding:.45rem .1rem 0}.the small{font-size:1.3rem}
+.the button{font-size:3.6rem}.the span{font-size:2.5rem;line-height:1.04;padding:.45rem .1rem 0}.the small{font-size:1.3rem}
 .hero p{font-size:1.75rem;line-height:1.3}
 .go{font-size:1.9rem}
 .wrap h2{font-size:2.5rem}
