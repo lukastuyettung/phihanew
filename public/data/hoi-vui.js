@@ -77,7 +77,7 @@ Cái gì chỉ nở vào ban đêm mà không nở ban ngày?|Hoa quỳnh|Hoa h�
 Cái gì bạn có thể cầm bằng tay trái nhưng không bao giờ cầm bằng tay phải?|Khuỷu tay phải|Cổ tay trái|Ngón tay cái trái|Tay phải không thể tự với tới để cầm chặt khuỷu tay của chính nó.
 Cái gì càng nhiều người biết thì càng nhanh hỏng?|Bí mật|Cái máy móc|Căn nhà|Bí mật bị lộ cho nhiều người thì không còn là bí mật nữa.
 Cái gì có thể rơi xuống nước mà không phát ra tiếng động?|Ánh trăng|Viên đá|Cục gạch|Bóng trăng soi bóng rọi xuống mặt nước tĩnh lặng không tiếng vang.
-Con gì đi đâu cũng cõng nhà theo?|Con ốc|Con cá|Con chim|Vỏ ốc chính là cái nhà của nó.
+Con gì trời chưa sáng đã kêu cả xóm thức dậy?|Con gà trống|Con cá|Con thỏ|Gà gáy là bà con biết trời gần sáng.
 Cái gì có thể dài ra khi bị kéo nhưng ngắn lại khi buông?|Dây thun|Sợi dây thép|Cái thước|Dây thun co giãn theo lực kéo.
 Con gì ăn no bụng to mắt híp, mồm kêu ụt ịt?|Con heo|Con bò|Con vịt|Câu đố quen của trẻ con.
 Con gì đuôi ngắn tai dài, mắt hồng lông mượt, có tài chạy nhanh?|Con thỏ|Con chuột|Con dê|Câu đố dân gian về con thỏ.
