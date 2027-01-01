@@ -35,6 +35,13 @@ let cur=null,timers=[];const later=(f,t)=>{const i=setTimeout(f,t);timers.push(i
 const stop=()=>{timers.forEach(clearTimeout);timers=[];synth?.cancel()};
 const bd=$('bd'),board=h=>{bd.innerHTML=h};
 let armed=0;const foot=l=>{armed=Date.now()+650;$('ft').innerHTML='';l.filter(Boolean).forEach(([t,f,p,off])=>{const b=document.createElement('button');b.className='key'+(p?' p':'');b.textContent=t;b.disabled=!!off;b.onclick=()=>{if(Date.now()<armed&&p)return;S.tap();f(b)};$('ft').append(b)});requestAnimationFrame(()=>scrollTo({top:0}))};
+/* chữ to hết cỡ mà vẫn gọn trong khung: thử từ to xuống nhỏ */
+const root=document.documentElement.style;
+function fit(){if(!cur||innerWidth<900)return;const H=document.documentElement,rem=parseFloat(getComputedStyle(H).fontSize),run=(v,min,ok)=>{for(let z=1;;z-=.05){root.setProperty(v,z.toFixed(2));if(ok()||z<=min)return}};
+ const ops=[...bd.querySelectorAll('.op')],who=document.querySelector('.who'),room=()=>H.scrollHeight<=innerHeight+1;root.setProperty('--wz',.6);
+ const cao=rem*4.35;run('--fz',1,()=>1);run('--oz',.66,()=>ops.every(o=>o.offsetHeight<=cao));if(!room())run('--fz',.6,room);
+ const khung=$('ft').offsetTop-document.querySelector('.top').offsetHeight-rem*2;run('--wz',.75,()=>who.offsetHeight<=khung&&room())}
+const mo=new MutationObserver(fit);[bd,$('ft'),$('say')].forEach(x=>mo.observe(x,{childList:true,subtree:true,characterData:true}));$('cha').onload=fit;addEventListener('resize',fit);document.fonts?.ready.then(fit);
 const say=t=>{$('say').textContent=t};
 const face=(k,j)=>{const c=$('cha');c.src=IMG[k];c.classList.remove('nhay');if(j){void c.offsetWidth;c.classList.add('nhay')}};
 const show=e=>e?.scrollIntoView({block:'nearest',behavior:'smooth'});
@@ -79,7 +86,7 @@ function ghep(k,isWord){const next=()=>{stop();face(G[cur].img);const x=deal(k),
 const GO={
 tri:()=>quiz('tri').next(),vui:()=>quiz('vui').next(),cadao:()=>quiz('cadao').next(),que:()=>quiz('que').next(),anh:()=>quiz('anh').next(),
 nui(){let h=0;const M=6,P=[...Array(M+1)].map((_,i)=>[42+i*104,142-i*17]);
- const top=n=>`<svg class="nui" viewBox="0 -52 700 222" role="img" aria-label="Cô Hà đang ở bậc ${h} trên ${M}"><path d="M0 170V150L${P.map(p=>`${p[0]-20} ${p[1]+16}L${p[0]+26} ${p[1]+16}`).join('L')}L700 40V170z" fill="#6FA35A"/><path d="M0 170L300 128 520 100 700 78V170z" fill="#4C7F48"/>${P.map((p,i)=>`<text x="${p[0]}" y="${p[1]+38}" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">${i||''}</text>`).join('')}<path d="M684 40V2l-34 11 34 11" fill="#D92F5C" stroke="#1F1A17" stroke-width="4"/><image href="${IMG.oke}" x="${P[h][0]-52}" y="${P[h][1]-90}" width="104" height="107"/></svg><p class="sub">Câu ${n} trên 10. Lên bậc ${h} trên ${M}</p>`;
+ const top=n=>`<svg class="nui" viewBox="0 -52 700 222" role="img" aria-label="Cô Hà đang ở bậc ${h} trên ${M}"><path d="M0 170V150L${P.map(p=>`${p[0]-20} ${p[1]+16}L${p[0]+26} ${p[1]+16}`).join('L')}L700 40V170z" fill="#6FA35A"/><path d="M0 170L300 128 520 100 700 78V170z" fill="#4C7F48"/>${P.map((p,i)=>`<text x="${p[0]}" y="${p[1]+46}" text-anchor="middle" font-size="34" font-weight="800" fill="#fff">${i||''}</text>`).join('')}<path d="M684 40V2l-34 11 34 11" fill="#D92F5C" stroke="#1F1A17" stroke-width="4"/><image href="${IMG.oke}" x="${P[h][0]-52}" y="${P[h][1]-90}" width="104" height="107"/></svg><p class="sub">Câu ${n} trên 10. Lên bậc ${h} trên ${M}</p>`;
  const q=quiz('nui',{max:10,top,end:ok=>{if(ok&&h<M){h++;const i=bd.querySelector('image');i.setAttribute('x',P[h][0]-52);i.setAttribute('y',P[h][1]-90)}if(h==M)foot([['Lên tới đỉnh rồi!',fin,1]])},finish:()=>fin()});
  const fin=()=>win(h==M?'Lên tới đỉnh!':`Leo được ${h} bậc`,h==M?'Cả nhà giỏi quá, cô Hà cắm cờ rồi nha!':'Nghỉ uống miếng nước rồi leo lại nha cả nhà.','Leo lại từ đầu',()=>GO.nui(),h==M?'nui':'oke');q.next()},
 tu:()=>ghep('tu',1).next(),cau:()=>ghep('cau',0).next(),
@@ -109,7 +116,7 @@ the(){stop();face(G.the.img);say(G.the.say);readText=G.the.say;const P=[];for(le
 /* ---------- danh sách game ---------- */
 const G={
 the:{n:'Ghép câu tục ngữ',img:'vui',c:'#FFC629',m:1,say:'Cả nhà bình luận hai số, cô lật hai thẻ. Ghép lại thành câu bốn chữ là ăn điểm!'},
-vat:{n:'Vén màn đoán đồ xưa',img:'nonla',c:'#FFE9B0',m:1,say:'Sau màn là món đồ thời xưa. Chọn ô nào thì trả lời câu hỏi của ô đó, trúng mới được mở!'},
+vat:{n:'Vén màn đoán đồ xưa',img:'nonla',c:'#FFE9B0',m:1,say:'Món đồ xưa gì đây? Chọn một ô, trả lời trúng thì cô mở!'},
 emo:{n:'Đuổi hình bắt chữ',img:'may',c:'#B9DFA0',m:1,say:'Nhìn hình đoán thành ngữ. Ai ra trước bình luận liền nha!'},
 tu:{n:'Trò chơi xếp từ',img:'sach',c:'#BFE6DC',say:'Mấy chữ cái này ráp lại thành từ gì, cả nhà ơi?'},
 cau:{n:'Thử tài văn thơ',img:'tho',c:'#FFC9A3',say:'Câu này bị xáo chữ rồi. Cả nhà xếp lại giùm cô!'},
