@@ -62,8 +62,8 @@ Lễ té nước Songkran là của nước nào?|Thái Lan|Nhật Bản|Ấn Đ
 Đỉnh đèo nào nằm giữa Huế và Đà Nẵng?|Đèo Hải Vân|Đèo Ngang|Đèo Cả|Đèo được gọi là thiên hạ đệ nhất hùng quan.
 Đảo Lý Sơn nổi tiếng với cây gì?|Tỏi|Dừa|Hồ tiêu|Tỏi trồng trên cát và đất núi lửa.
 Hồ nước ngọt tự nhiên lớn nhất Việt Nam là hồ nào?|Hồ Ba Bể|Hồ Tây|Hồ Xuân Hương|Hồ nằm trong vườn quốc gia ở miền Bắc.
-Cột cờ Lũng Cú nằm ở vùng nào?|Hà Giang|Cà Mau|Lạng Sơn|Nơi này gần điểm cực Bắc của nước ta.
-Điểm cực Nam trên đất liền nước ta nằm ở đâu?|Cà Mau|Kiên Giang|Bạc Liêu|Mũi Cà Mau có rừng đước và bãi bồi.
+Cột cờ Lũng Cú nằm ở vùng nào?|Hà Giang|Cà Mau|Lạng Sơn|Gần điểm cực Bắc, nay thuộc tỉnh Tuyên Quang sau sáp nhập 2025.
+Điểm cực Nam trên đất liền nước ta nằm ở đâu?|Cà Mau|Cần Thơ|Vĩnh Long|Mũi Cà Mau có rừng đước và bãi bồi.
 Thành phố nào được gọi là thành phố hoa phượng đỏ?|Hải Phòng|Huế|Nha Trang|Hè tới, phượng nở đỏ nhiều con đường.
 Thành phố nào được gọi là thành phố ngàn hoa?|Đà Lạt|Cần Thơ|Vũng Tàu|Đà Lạt có Festival Hoa.
 Di tích Địa đạo Củ Chi ở gần thành phố nào?|Thành phố Hồ Chí Minh|Hà Nội|Đà Nẵng|Hệ thống đường hầm dài khoảng 250 cây số.

@@ -24,7 +24,7 @@ KHO["duoi-hinh"] = `
 🐕💪🏠|Chó cậy gần nhà|Ỷ thế nên làm oai
 ⛵💨👍|Thuận buồm xuôi gió|Mọi việc trôi chảy
 🐛🍲😞|Con sâu làm rầu nồi canh|Một người làm ảnh hưởng cả nhóm
-⏰🟰🥇|Thời gian là vàng|Quý từng phút từng giây
+⏰👉🥇|Thời gian là vàng|Quý từng phút từng giây
 💧🦆🤷|Nước đổ đầu vịt|Nói hoài mà chẳng vào tai
 🐝👕|Nuôi ong tay áo|Giúp người rồi bị người hại lại
 🐄💨🔨🏚️|Mất bò mới lo làm chuồng|Để xảy ra chuyện rồi mới lo
@@ -48,11 +48,11 @@ KHO["duoi-hinh"] = `
 ⚙️💪📅🪡|Có công mài sắt có ngày nên kim|Kiên trì thì việc khó cũng xong
 1️⃣🌳❌⛰️|Một cây làm chẳng nên non|Một mình thì khó làm việc lớn
 3️⃣🌳🤝⛰️|Ba cây chụm lại nên hòn núi cao|Đoàn kết thì mạnh
-👨🟰⛰️|Công cha như núi Thái Sơn|Công ơn của cha rất lớn
+👨👉⛰️|Công cha như núi Thái Sơn|Công ơn của cha rất lớn
 🌧️🧍☀️|Dầm mưa dãi nắng|Làm lụng cực khổ ngoài trời
-🙂↔️💔|Xa mặt cách lòng|Ít gặp nhau thì tình cảm dễ phai
+👋😔💔|Xa mặt cách lòng|Ít gặp nhau thì tình cảm dễ phai
 💊😖👍|Thuốc đắng dã tật|Lời khuyên khó nghe nhưng có ích
-🤐🟰🥇|Im lặng là vàng|Có lúc ít nói lại hay hơn
+🤐👉🥇|Im lặng là vàng|Có lúc ít nói lại hay hơn
 🏠🔥🐭|Cháy nhà ra mặt chuột|Gặp chuyện mới lộ người xấu
 🐱👏🐱📏|Mèo khen mèo dài đuôi|Tự khen mình
 🏮🏃🚗|Cầm đèn chạy trước ô tô|Vội vàng làm trước phần của người khác
@@ -64,17 +64,17 @@ KHO["duoi-hinh"] = `
 🚫👨‍🏫❓|Không thầy đố mày làm nên|Công ơn của người thầy
 💯👂1️⃣👀|Trăm nghe không bằng một thấy|Tận mắt thấy đáng tin hơn
 🚶☀️🛣️🧠|Đi một ngày đàng học một sàng khôn|Đi nhiều thì biết nhiều
-🍙😫🟰📦😌|Một miếng khi đói bằng một gói khi no|Giúp nhau lúc khó thì quý vô cùng
+🍙😫👉📦😌|Một miếng khi đói bằng một gói khi no|Giúp nhau lúc khó thì quý vô cùng
 👅7️⃣🔄🗣️|Uốn lưỡi bảy lần trước khi nói|Nghĩ kỹ rồi hãy nói
 🖋️⚫💡✨|Gần mực thì đen gần đèn thì rạng|Ở gần ai thì dễ giống người đó
 🌊🚣💪|Chớ thấy sóng cả mà ngã tay chèo|Gặp khó đừng bỏ cuộc
 🍂➡️🌳|Lá rụng về cội|Đi đâu rồi cũng nhớ quê
 🍃🤗🍂|Lá lành đùm lá rách|Người đỡ hơn giúp người khó khăn
 🐦🏡👤👴|Chim có tổ người có tông|Ai cũng có nguồn cội
-😄🟰🔟💊|Một nụ cười bằng mười thang thuốc bổ|Vui vẻ thì khỏe người
+😄👉🔟💊|Một nụ cười bằng mười thang thuốc bổ|Vui vẻ thì khỏe người
 👫🤝🪣🌊|Thuận vợ thuận chồng tát biển Đông cũng cạn|Vợ chồng đồng lòng thì việc gì cũng xong
 🐉🧚👶|Con Rồng cháu Tiên|Nguồn gốc của người Việt
-🟫🟰🥇|Tấc đất tấc vàng|Đất đai rất quý
+🟫👉🥇|Tấc đất tấc vàng|Đất đai rất quý
 👡➡️🤰|Đi guốc trong bụng|Hiểu rõ người khác nghĩ gì
 🧹🏠🍚😋|Nhà sạch thì mát bát sạch ngon cơm|Giữ nhà cửa sạch sẽ
 🌲🥇🌊🥈|Rừng vàng biển bạc|Tài nguyên đất nước giàu có

@@ -43,12 +43,12 @@ Cái gì có thể chạy vòng quanh sân mà không hề di chuyển?|Hàng r�
 Cái gì có đầu, có đuôi nhưng không có thân?|Đồng xu|Con rắn|Cái kim|Đồng xu có mặt đầu và mặt đuôi theo cách gọi trong trò tung đồng xu.
 Cái gì có lưỡi nhưng không biết nếm?|Con dao|Con người|Con mèo|Dao có lưỡi dao nhưng không có vị giác.
 Cái gì có mũi nhưng không biết ngửi, có cánh nhưng không biết bay?|Máy bay|Con chim|Cái thuyền|Máy bay có mũi máy bay và cánh máy bay.
-Cái gì có nhiều mắt nhưng không nhìn thấy?|Củ khoai tây|Con nhện|Quả dứa|Khoai tây có những chồi được gọi là mắt khoai.
+Cái gì có nhiều mắt nhưng không nhìn thấy?|Củ khoai tây|Con nhện|Quả chuối|Khoai tây có những chồi được gọi là mắt khoai.
 Cái gì có rễ mà không phải cây?|Chiếc răng|Ngọn núi|Con sông|Răng có chân răng hay rễ răng nằm trong xương hàm.
 Cái gì có thể đi khắp thế giới nhưng luôn nằm ở một góc?|Con tem|Tấm bản đồ|Chiếc vali|Con tem nằm ở góc phong bì nhưng có thể theo thư đi khắp thế giới.
-Cái gì càng thổi càng lớn?|Bong bóng|Ngọn lửa|Cái còi|Bong bóng được bơm hoặc thổi càng nhiều thì càng lớn.
+Cái gì càng thổi càng lớn?|Bong bóng|Cái kèn|Cái còi|Bong bóng được bơm hoặc thổi càng nhiều thì càng lớn.
 Thứ gì bạn phải đập vỡ trước khi dùng?|Quả trứng|Cái bát|Hộp sữa|Muốn dùng phần bên trong quả trứng thường phải đập vỏ.
-Cái gì càng gọt càng nhỏ?|Bút chì|Quả dưa|Cây gỗ|Bút chì càng gọt thì càng ngắn và nhỏ đi.
+Cái gì càng gọt càng nhỏ?|Bút chì|Cục tẩy|Cây thước|Bút chì càng gọt thì càng ngắn và nhỏ đi.
 Con gì ngủ mà vẫn đứng?|Ngựa|Mèo|Khỉ|Ngựa có thể ngủ đứng nhờ cấu tạo đặc biệt ở chân.
 Con gì có tám chân nhưng không phải nhện?|Bạch tuộc|Cua|Kiến|Bạch tuộc có tám xúc tu thường được ví như tám chân.
 Con gì có thể đổi màu để ngụy trang?|Tắc kè hoa|Cá heo|Chim sẻ|Tắc kè hoa nổi tiếng với khả năng thay đổi màu sắc.
@@ -71,13 +71,13 @@ Bàn nào không có chân mà vẫn ăn được cơm?|Bàn tay|Bàn thắng|B�
 Bánh gì ăn vào mà không no bụng chút nào?|Bánh vẽ|Bánh bao|Bánh rán|Bánh vẽ chỉ là lời hứa suông hoặc hình ảnh tượng trưng.
 Đường nào không có xe cộ lưu thông bao giờ?|Đường chỉ tay|Đường đất|Đường hầm|Đường chỉ tay nằm trong lòng bàn tay mỗi người.
 Cây gì chẳng ai tưới mà cứ mọc dọc đường?|Cây số|Cây bàng|Cây nấm|Đi một cây số là gặp thêm một cột.
-Đồng nào không thể tiêu được bằng tiền?|Đồng hồ|Đồng xu|Đồng bạc|Đồng hồ là vật dụng đo thời gian chứ không phải tiền tệ.
+Đồng nào chẳng bao giờ tiêu được?|Đồng hồ|Đồng xu|Đồng bạc|Đồng hồ là vật dụng đo thời gian chứ không phải tiền tệ.
 Con gì chỉ ăn giấy và mực suốt ngày?|Máy in|Con gián|Con chuột|Máy in cần nạp giấy và mực in để hoạt động.
 Cái gì chỉ nở vào ban đêm mà không nở ban ngày?|Hoa quỳnh|Hoa hồng|Hoa mai|Hoa quỳnh đặc tính nở hoa thơm ngát vào lúc đêm muộn.
 Cái gì bạn có thể cầm bằng tay trái nhưng không bao giờ cầm bằng tay phải?|Khuỷu tay phải|Cổ tay trái|Ngón tay cái trái|Tay phải không thể tự với tới để cầm chặt khuỷu tay của chính nó.
 Cái gì càng nhiều người biết thì càng nhanh hỏng?|Bí mật|Cái máy móc|Căn nhà|Bí mật bị lộ cho nhiều người thì không còn là bí mật nữa.
-Cái gì có thể rơi xuống nước mà không phát ra tiếng động?|Ánh trăng|Viên đá|Chiếc lá|Bóng trăng soi bóng rọi xuống mặt nước tĩnh lặng không tiếng vang.
-Con gì có ba tim?|Bạch tuộc|Cá mập|Cá voi|Bạch tuộc có ba trái tim.
+Cái gì có thể rơi xuống nước mà không phát ra tiếng động?|Ánh trăng|Viên đá|Cục gạch|Bóng trăng soi bóng rọi xuống mặt nước tĩnh lặng không tiếng vang.
+Con gì đi đâu cũng cõng nhà theo?|Con ốc|Con cá|Con chim|Vỏ ốc chính là cái nhà của nó.
 Cái gì có thể dài ra khi bị kéo nhưng ngắn lại khi buông?|Dây thun|Sợi dây thép|Cái thước|Dây thun co giãn theo lực kéo.
 Con gì ăn no bụng to mắt híp, mồm kêu ụt ịt?|Con heo|Con bò|Con vịt|Câu đố quen của trẻ con.
 Con gì đuôi ngắn tai dài, mắt hồng lông mượt, có tài chạy nhanh?|Con thỏ|Con chuột|Con dê|Câu đố dân gian về con thỏ.
