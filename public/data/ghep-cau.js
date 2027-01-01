@@ -52,4 +52,54 @@ Xa mặt|cách lòng|Ít gặp nhau thì tình cảm dễ phai
 Thuốc đắng|dã tật|Lời khuyên khó nghe nhưng có ích
 Há miệng|chờ sung|Lười biếng ngồi đợi may mắn
 Máu chảy|ruột mềm|Người thân gặp nạn thì mình xót xa
+Ăn nhờ|ở đậu|Cảnh sống tạm nhà người khác
+Buôn gánh|bán bưng|Nghề bán rong vất vả
+Cá chậu|chim lồng|Cảnh sống bị gò bó, mất tự do
+Cầm cân|nảy mực|Giữ sự công bằng khi phân xử
+Châu chấu|đá xe|Yếu mà dám chống lại kẻ mạnh
+Chó treo|mèo đậy|Cất đồ ăn cho khéo kẻo chó mèo ăn mất
+Chuột sa|chĩnh gạo|Gặp may, rơi vào chỗ sung sướng
+Có mới|nới cũ|Có cái mới thì lạnh nhạt cái cũ
+Con Rồng|cháu Tiên|Cách người Việt gọi nguồn gốc của mình
+Công thành|danh toại|Sự nghiệp và tiếng tăm đều trọn vẹn
+Của ít|lòng nhiều|Quà nhỏ mà tình cảm lớn
+Dầm mưa|dãi nắng|Làm lụng cực khổ ngoài trời
+Dục tốc|bất đạt|Nóng vội thì hỏng việc
+Đồng cam|cộng khổ|Cùng hưởng vui, cùng chịu khó
+Đồng tâm|hiệp lực|Chung một lòng, góp sức làm
+Giận cá|chém thớt|Bực người này trút sang người khác
+Giấu đầu|hở đuôi|Che giấu vụng nên bị lộ
+Khỉ ho|cò gáy|Nơi xa xôi vắng vẻ
+Kề vai|sát cánh|Gắn bó, cùng nhau làm việc
+Kín cổng|cao tường|Nhà giàu có, khó vào
+Lên thác|xuống ghềnh|Trải qua nhiều gian nan
+Lên voi|xuống chó|Cuộc đời lúc vinh lúc nhục
+Lời ăn|tiếng nói|Cách nói năng, cư xử
+Mặt nặng|mày nhẹ|Tỏ vẻ giận dỗi, khó chịu
+Mồm năm|miệng mười|Nói nhiều, nói lấn người khác
+Mưa dầm|thấm lâu|Nhẹ nhàng kiên trì thì có kết quả
+Mượn gió|bẻ măng|Lợi dụng lúc lộn xộn để kiếm lợi
+Năm nắng|mười mưa|Nỗi vất vả của người làm ruộng
+Ngày lành|tháng tốt|Ngày đẹp để làm chuyện vui
+Nhường cơm|sẻ áo|Giúp đỡ nhau lúc thiếu thốn
+Non xanh|nước biếc|Cảnh thiên nhiên đẹp
+Nước mắt|cá sấu|Sự thương xót giả tạo
+Rừng vàng|biển bạc|Tài nguyên đất nước giàu có
+Sơn hào|hải vị|Món ngon quý hiếm
+Tay làm|hàm nhai|Có làm thì mới có ăn
+Tay bắt|mặt mừng|Gặp nhau vui vẻ, niềm nở
+Tấc đất|tấc vàng|Đất đai rất quý
+Tai vách|mạch rừng|Chuyện kín vẫn dễ lọt ra ngoài
+Thả hổ|về rừng|Để kẻ nguy hiểm quay về chỗ mạnh của nó
+Thẳng cánh|cò bay|Ruộng đồng rộng mênh mông
+Tình làng|nghĩa xóm|Tình cảm giữa bà con hàng xóm
+Vạn sự|như ý|Lời chúc mọi việc theo ý mình
+Vụng chèo|khéo chống|Làm dở mà giỏi bào chữa
+Xanh vỏ|đỏ lòng|Bề ngoài một đằng, bên trong một nẻo
+Ba chìm|bảy nổi|Cuộc đời lận đận
+Chọn mặt|gửi vàng|Chọn người đáng tin mà giao việc
+Đi sớm|về khuya|Làm lụng cả ngày ngoài đường
+Gà trống|nuôi con|Cảnh người cha một mình nuôi con
+Khẩu Phật|tâm xà|Miệng hiền mà lòng ác
+Một vốn|bốn lời|Buôn bán lời nhiều
 `;
