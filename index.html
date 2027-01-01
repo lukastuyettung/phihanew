@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<title>Cô Hà Gamezone</title>
+<meta name="claude:search" content="Trang tổng hợp 11 game livestream của cô Hà: vén màn đoán đồ xưa, đuổi hình bắt chữ, ghép câu tục ngữ, xếp từ, xếp văn thơ, đố vui, tiếng vùng miền, học tiếng Anh có giọng đọc. Nút to, chữ to, khán giả trả lời bằng bình luận. Nền xanh ngọc hoa văn áo dài, nhân vật chibi.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/style.css">
+<meta name="theme-color" content="#0B6B57">
+</head><body>
+
+<main id="home">
+<section class="hero"><div class="light" id="light"></div>
+<button class="set" id="bset">Cài đặt</button>
+<div><section><h1>Cô Hà Gamezone</h1><p>Cảm ơn cả nhà đã ghé xem live của cô Hà</p><button class="go" id="any">Chọn game giùm cô</button></section><img id="heroimg" alt="Cô Hà mặc áo dài xanh vẫy tay chào"></div></section>
+<div class="wrap" id="list"></div>
+</main>
+
+<main id="play" hidden>
+<header class="top"><button id="bhome">Trang chủ</button><h2 id="ttl"></h2><button id="bread">Đọc to</button></header>
+<div class="stage"><div class="who"><img id="cha" alt=""><p id="say"></p></div><section class="board" id="bd" aria-live="polite"></section></div>
+<footer class="foot" id="ft"></footer>
+</main>
+
+<div id="win" hidden></div><div id="toast" role="status"></div>
+<dialog id="dlg"><h2>Cài đặt</h2>
+<h3>Cỡ chữ</h3><div class="row" id="s-co"><button class="key" data-v="">Vừa</button><button class="key" data-v="to">To</button><button class="key" data-v="rat">Rất to</button></div>
+<h3>Âm thanh</h3><div class="row r2" id="s-am"><button class="key" data-v="1">Bật</button><button class="key" data-v="">Tắt</button></div>
+<h3>Kho câu hỏi</h3><ul id="kho"></ul>
+<p style="margin:1.1rem 0 0"><button class="key p" id="bclose" style="width:100%">Xong</button></p></dialog>
+<script>const KHO={};</script>
+<script src="data/ca-dao.js"></script>
+<script src="data/do-xua.js"></script>
+<script src="data/duoi-hinh.js"></script>
+<script src="data/ghep-cau.js"></script>
+<script src="data/hoi-vui.js"></script>
+<script src="data/olympia.js"></script>
+<script src="data/tieng-anh.js"></script>
+<script src="data/tieng-que.js"></script>
+<script src="data/tri-tue.js"></script>
+<script src="data/van-tho.js"></script>
+<script src="data/xep-tu.js"></script>
+<script src="js/app.js"></script>
+</body></html>
