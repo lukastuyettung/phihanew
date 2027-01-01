@@ -59,6 +59,100 @@ Nhà hát hình con sò ở Úc nằm tại đâu?|Sydney|Melbourne|Perth|Nhà h
 Cá nào hay thả tiễn ông Táo?|Cá chép|Cá trê|Cá lóc|Tương truyền cá chép hóa rồng chở ông Táo về trời.
 Ban ngày ai cũng thấy, tự phát sáng, là thiên thể nào?|Mặt Trời|Mặt Trăng|Sao Kim|Mặt Trăng chỉ phản chiếu ánh sáng Mặt Trời.
 Đơn vị đo nào dùng cho dầu ăn, nước mắm?|Lít|Mét|Giờ|Một lít bằng 1.000 mililít.
+Thủ đô của Campuchia là thành phố nào?|Phnom Penh|Siem Reap|Battambang|Siem Reap là nơi có đền Angkor.
+Thủ đô của nước Anh là thành phố nào?|London|Manchester|Liverpool|Sông Thames chảy qua thành phố này.
+Thủ đô của nước Nga là thành phố nào?|Moskva|Saint Petersburg|Sochi|Quảng trường Đỏ nằm ở đây.
+Thủ đô của Trung Quốc là thành phố nào?|Bắc Kinh|Thượng Hải|Quảng Châu|Tử Cấm Thành nằm ở Bắc Kinh.
+Thủ đô của nước Đức là thành phố nào?|Berlin|Munich|Hamburg|Bức tường ngăn đôi thành phố này sụp năm 1989.
+Nước nào có hình dáng chữ S trên bản đồ?|Việt Nam|Nhật Bản|Cuba|Đường bờ biển nước ta dài hơn 3.000 cây số.
+Chùa Vàng nổi tiếng ở Bangkok thuộc nước nào?|Thái Lan|Lào|Myanmar|Bangkok có rất nhiều chùa mái vàng.
+Phở là món nổi tiếng của nước nào?|Việt Nam|Lào|Singapore|Phở có phở bò và phở gà.
+Bún bò là món gắn với xứ nào?|Huế|Cà Mau|Hải Phòng|Nước lèo thơm mùi sả và mắm ruốc.
+Mì Quảng gắn với vùng nào?|Quảng Nam|Quảng Ninh|Quảng Trị|Mì sợi to, nước xâm xấp, ăn với bánh tráng nướng.
+Hủ tiếu Mỹ Tho gắn với vùng nào?|Tiền Giang|Lâm Đồng|Nghệ An|Nhiều người thích sợi dai, nước lèo ngọt thanh.
+Nem chua là món nổi tiếng của xứ nào?|Thanh Hóa|Cần Thơ|Đà Lạt|Thịt lên men chua nhẹ, gói lá chuối.
+Nhãn lồng là đặc sản của nơi nào?|Hưng Yên|Bến Tre|Phú Yên|Ngày xưa nhãn này từng dùng để tiến vua.
+Vải thiều Lục Ngạn gắn với vùng nào?|Bắc Giang|Long An|Bình Thuận|Vải chín rộ vào đầu mùa hè.
+Trái thanh long trồng nhiều ở vùng nào?|Bình Thuận|Lào Cai|Hà Nội|Ban đêm vườn hay thắp đèn để cây ra hoa.
+Nước mắm Phú Quốc làm chủ yếu từ cá gì?|Cá cơm|Cá lóc|Cá tra|Cá ủ với muối trong thùng gỗ lớn.
+Mắm Châu Đốc là đặc sản của tỉnh nào?|An Giang|Đồng Nai|Ninh Thuận|Chợ Châu Đốc bán rất nhiều loại mắm.
+Bánh tét gói bằng lá gì?|Lá chuối|Lá sen|Lá tre|Bánh hình trụ dài, hay ăn kèm củ kiệu.
+Bánh xèo có màu vàng nhờ gì?|Bột nghệ|Ớt bột|Lá dứa|Bột gạo pha nghệ rồi đổ vào chảo nóng.
+Lá dứa làm món ăn có màu gì?|Màu xanh lá|Màu đỏ|Màu tím|Lá dứa còn cho mùi thơm nhẹ.
+Lá cẩm dùng nấu xôi thường cho màu gì?|Màu tím|Màu trắng|Màu cam|Xôi lá cẩm nhìn rất đẹp mắt.
+Chè trôi nước có hình gì?|Hình tròn|Hình vuông|Hình tam giác|Bên trong là nhân đậu xanh.
+Món cá kho tộ nấu trong cái gì?|Nồi đất nhỏ|Ống tre|Chảo gang lớn|Tộ là cái tô, cái nồi bằng đất.
+Cà phê trồng nhiều nhất ở vùng nào nước ta?|Tây Nguyên|Đồng bằng sông Cửu Long|Đồng bằng sông Hồng|Đất đỏ bazan rất hợp cây cà phê.
+Trà Thái Nguyên nổi tiếng vì thứ gì?|Búp trà xanh|Hoa cúc khô|Hột é|Trà có vị chát nhẹ rồi ngọt hậu.
+Lúa gạo trồng nhiều nhất ở vùng nào nước ta?|Đồng bằng sông Cửu Long|Tây Nguyên|Đông Bắc|Nơi đây được gọi là vựa lúa của cả nước.
+Ruộng bậc thang Mù Cang Chải thuộc vùng nào?|Yên Bái|Bến Tre|Khánh Hòa|Lúa chín vàng vào khoảng tháng 9, tháng 10.
+Phố cổ treo nhiều đèn lồng ở Quảng Nam là nơi nào?|Hội An|Sa Pa|Vũng Tàu|Rằm hằng tháng phố tắt bớt đèn điện.
+Tháp Bà Ponagar nằm ở thành phố nào?|Nha Trang|Hà Nội|Cần Thơ|Tháp do người Chăm xây bằng gạch.
+Động Phong Nha nằm ở vùng nào?|Quảng Bình|Ninh Bình|Hòa Bình|Khách ngồi thuyền đi vào trong động.
+Cầu Trường Tiền bắc qua sông nào?|Sông Hương|Sông Hàn|Sông Hậu|Cầu nằm giữa lòng thành phố Huế.
+Cầu Long Biên bắc qua sông nào?|Sông Hồng|Sông Đáy|Sông Mã|Cầu xây xong từ đầu thế kỷ 20.
+Cầu Cần Thơ bắc qua sông nào?|Sông Hậu|Sông Hương|Sông Đồng Nai|Cầu khánh thành năm 2010.
+Bến Ninh Kiều nằm ở thành phố nào?|Cần Thơ|Huế|Nha Trang|Buổi tối nhiều người ra bến hóng gió sông.
+Núi Bà Đen nằm ở vùng nào?|Tây Ninh|Kiên Giang|Thái Bình|Đây là ngọn núi cao nhất Nam Bộ.
+Miếu Bà Chúa Xứ ở đâu?|Châu Đốc, núi Sam|Đồng Tháp Mười|Bảo Lộc|Lễ vía Bà diễn ra vào tháng Tư âm lịch.
+Tòa Thánh Cao Đài nổi tiếng nhất ở đâu?|Tây Ninh|Quảng Ngãi|Lạng Sơn|Khách tới tham quan quanh năm.
+Lăng Khải Định nằm ở thành phố nào?|Huế|Hà Nội|Đà Lạt|Bên trong khảm nhiều mảnh sành sứ.
+Ruộng muối Cà Ná thuộc vùng nào?|Ninh Thuận|An Giang|Hòa Bình|Nắng nhiều, mưa ít nên làm muối rất tốt.
+Đất nước thống nhất, Nam Bắc một nhà vào năm nào?|1975|1954|1986|Ngày 30 tháng 4 năm 1975.
+Chiến thắng Rạch Gầm Xoài Mút gắn với ai?|Nguyễn Huệ|Lý Thường Kiệt|Lê Lợi|Trận thủy chiến đánh quân Xiêm đầu năm 1785.
+Trần Hưng Đạo đánh thắng quân nào?|Quân Nguyên Mông|Quân Thanh|Quân Xiêm|Ông là tác giả Hịch tướng sĩ.
+Ai đọc Tuyên ngôn Độc lập ngày 2 tháng 9 năm 1945?|Hồ Chí Minh|Phan Bội Châu|Phan Châu Trinh|Buổi lễ diễn ra ở quảng trường Ba Đình.
+Vua Hùng thứ mấy kén rể cho Mỵ Nương?|Thứ 18|Thứ 6|Thứ 10|Từ đó có chuyện Sơn Tinh, Thủy Tinh.
+Lạc Long Quân và Âu Cơ sinh ra bao nhiêu trứng?|Một trăm|Mười|Năm mươi|Năm mươi con theo cha, năm mươi con theo mẹ.
+Trong chuyện trầu cau, người em hóa thành gì?|Tảng đá vôi|Cây cau|Dây trầu|Người anh hóa cây cau, người vợ hóa dây trầu.
+Chú Cuội ngồi gốc cây gì trên cung trăng?|Cây đa|Cây bưởi|Cây me|Cuội bay theo cây lên trời.
+Ai ở trên cung trăng với thỏ ngọc?|Chị Hằng|Cô Tấm|Bà Chúa Tuyết|Trung thu tụi nhỏ hay hát về chị.
+Con gì là cậu ông trời?|Con cóc|Con rùa|Con rồng|Cóc nghiến răng thì trời đổ mưa.
+Thằng Bờm đổi cái quạt mo lấy gì?|Nắm xôi|Ba bò chín trâu|Ao sâu cá mè|Phú ông đưa nhiều thứ mà Bờm chỉ cười khi thấy xôi.
+Nàng Bạch Tuyết sống với mấy chú lùn?|Bảy|Năm|Chín|Nàng ăn trúng trái táo độc.
+Lọ Lem đánh rơi vật gì ở buổi khiêu vũ?|Chiếc giày|Chiếc nhẫn|Cái khăn|Hoàng tử nhờ chiếc giày mà tìm ra nàng.
+Thầy trò Đường Tăng đi đâu thỉnh kinh?|Tây Thiên|Đông Hải|Nam Sơn|Dọc đường gặp đủ loại yêu quái.
+Trong Tam Quốc, ai có râu dài, mặt đỏ?|Quan Vũ|Trương Phi|Tào Tháo|Ông cầm cây thanh long đao.
+Ba anh em kết nghĩa vườn đào gồm Lưu Bị, Quan Vũ và ai?|Trương Phi|Triệu Vân|Khổng Minh|Trương Phi là em út.
+Bao Công nổi tiếng vì điều gì?|Xử án công bằng|Vẽ tranh đẹp|Nấu ăn ngon|Trên phim ông có mặt đen và vầng trăng trên trán.
+Tuồng Đời cô Lựu thuộc loại hình nào?|Cải lương|Chèo|Múa rối nước|Tác giả là soạn giả Trần Hữu Trang.
+Nghệ nhân múa rối nước đứng ở đâu để điều khiển?|Dưới nước, sau mành|Trên mái nhà|Giữa khán giả|Họ dùng sào và dây giấu dưới mặt nước.
+Nhà rông là nhà chung của buôn làng ở vùng nào?|Tây Nguyên|Nam Bộ|Đồng bằng sông Hồng|Mái nhà rông cao vút như lưỡi rìu.
+Hát ví, hát giặm là của xứ nào?|Nghệ Tĩnh|Cà Mau|Đà Lạt|Ngày xưa người ta hát lúc quay tơ, chèo đò.
+Cây đàn guitar thường có mấy dây?|Sáu dây|Ba dây|Mười hai dây|Guitar cải lương thì phím lõm xuống.
+Đàn kìm còn có tên gì?|Đàn nguyệt|Đàn tranh|Đàn đá|Thùng đàn tròn như mặt trăng.
+Múa lân hay đi cùng nhân vật nào?|Ông Địa|Ông Táo|Ông Đồ|Ông Địa bụng bự, tay cầm quạt.
+Nghề nào bắt mạch, bốc thuốc nam thuốc bắc?|Thầy thuốc đông y|Thợ may|Thợ rèn|Ngày xưa hay gọi là ông lang, thầy lang.
+Ông Đồ ngày Tết làm gì?|Viết chữ thư pháp|Bán pháo|Múa lân|Người ta xin chữ để cầu may.
+Mâm ngũ quả có mấy loại trái cây?|Năm|Ba|Bảy|Miền Nam hay chưng mãng cầu, dừa, đu đủ, xoài.
+Trái nào miền Nam kiêng chưng Tết vì nghe như "chúi nhủi"?|Trái chuối|Trái dừa|Trái xoài|Miền Bắc thì mâm ngũ quả lại hay có nải chuối.
+Hoa nào đặc trưng cho Tết miền Bắc?|Hoa đào|Hoa phượng|Hoa bằng lăng|Hoa đào Nhật Tân rất nổi tiếng.
+Hoa nào gắn với mùa hè và học trò?|Hoa phượng|Hoa cúc|Hoa mai|Phượng nở là sắp nghỉ hè.
+Hoa hướng dương quay theo cái gì?|Mặt Trời|Mặt Trăng|Ngọn gió|Cây non xoay theo nắng trong ngày.
+Cây nào gắn với làng quê và hay làm đòn gánh?|Cây tre|Cây thông|Cây cao su|Tre còn đan rổ, làm nhà, làm cầu.
+Mủ cây nào dùng làm vỏ xe?|Cây cao su|Cây dừa|Cây mít|Công nhân cạo mủ từ lúc trời còn tối.
+Trái nào vừa uống nước vừa ăn cơm bên trong?|Trái dừa|Trái ổi|Trái chanh|Cơm dừa già thì vắt nước cốt.
+Trái gì xanh thì làm gỏi, chín thì ruột cam?|Đu đủ|Trái cóc|Trái me|Gỏi đu đủ khô bò nhiều người mê.
+Củ nào màu cam mà thỏ hay ăn trong truyện tranh?|Cà rốt|Củ cải trắng|Củ sen|Cà rốt tốt cho mắt.
+Rau nào leo giàn, trái dài, hay nấu canh tôm?|Bầu|Cải|Dền|Bầu còn được nhắc trong ca dao với bí.
+Hột gì rang lên cắn lách tách ngày Tết?|Hột dưa|Hột é|Hột gạo|Cắn hột dưa là phải có người tám chuyện.
+Con gì giăng tơ bắt mồi?|Con nhện|Con kiến|Con dế|Nhện có tám chân.
+Con gì ban đêm bụng phát sáng?|Đom đóm|Chuồn chuồn|Châu chấu|Hồi nhỏ nhiều người bắt bỏ vô lọ.
+Sâu bướm lớn lên thành con gì?|Con bướm|Con ong|Con ve|Sâu làm kén rồi mới hóa bướm.
+Con gì kêu râm ran suốt mùa hè?|Con ve|Con thằn lằn|Con ốc|Ve đực mới kêu.
+Con gì bắt chuột giỏi, hay nằm phơi nắng?|Con mèo|Con vịt|Con dê|Mèo ngủ hơn nửa ngày.
+Con gì đi chậm, có mai, sống rất lâu?|Con rùa|Con thỏ|Con sóc|Rùa còn có chuyện chạy thi với thỏ.
+Con gì hay được ví trong câu "nhát như..."?|Con thỏ|Con cọp|Con trâu|Người ta hay nói nhát như thỏ đế.
+Con chim nào xòe đuôi đẹp như cây quạt?|Con công|Con cò|Con vịt|Con trống mới có bộ đuôi dài rực rỡ.
+Cá nào sống ở ruộng, kho tiêu hay nướng trui?|Cá lóc|Cá thu|Cá mập|Miền Bắc gọi là cá quả hay cá chuối.
+Một năm có bao nhiêu tháng?|12 tháng|10 tháng|14 tháng|Năm nhuận âm lịch thì có 13 tháng.
+Một tuần có bao nhiêu ngày?|Bảy ngày|Năm ngày|Mười ngày|Thứ Hai tới Chủ nhật.
+Một cây số bằng bao nhiêu mét?|1.000 mét|100 mét|500 mét|Cây số là cách gọi quen của ki lô mét.
+Một ký bằng bao nhiêu gram?|1.000 gram|100 gram|500 gram|Nửa ký là 500 gram.
+Mặt Trời mọc ở hướng nào?|Hướng đông|Hướng tây|Hướng bắc|Chiều thì lặn ở hướng tây.
+Đèn giao thông màu gì thì dừng lại?|Màu đỏ|Màu xanh|Màu tím|Đèn xanh mới được chạy.
+Gọi cấp cứu y tế ở Việt Nam bấm số mấy?|115|113|114|113 là công an, 114 là chữa cháy.
+Gọi chữa cháy ở Việt Nam bấm số mấy?|114|115|113|115 là cấp cứu y tế.
 `;
 
 // Các món đồ sau bức màn
